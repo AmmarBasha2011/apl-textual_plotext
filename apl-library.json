@@ -1,0 +1,20 @@
+{
+  "name": "textual_plotext",
+  "package": "textual-plotext",
+  "version": "1.0.0",
+  "title": "مكتبة textual_plotext — مكتبة textual_plotext للغة APL للغة APL",
+  "description": "مكتبة textual_plotext للغة APL. كلمات عربية للغة APL تلف حزمة textual_plotext.",
+  "entry": "textual_plotext_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "textual-plotext"
+  ],
+  "libraries": [],
+  "keywords": [
+    "apl",
+    "arabic",
+    "textual_plotext"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-textual_plotext"
+}
